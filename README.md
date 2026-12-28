@@ -2,6 +2,10 @@
 
 The upstream base is `e1a94d6a140163b9ce352ea00859fec60ad7fa9d`. Only the simulator controller, its launcher, documentation and tests changed. No hardware node changed. Normal launch leaves the added behavior disabled.
 
+## Headless Gazebo
+
+[See the 30 runs, measured trajectories and reproduction instructions](gazebo/README.md). With simulator pose feedback on a flat plane, mean position RMSE went from 14.12 cm to 4.23 cm. This experiment uses the repository vehicle and drive plugin, without image processing or a physical robot.
+
 ## ROS 2 integration check
 
 [Three Jazzy runs with real DDS delivery](ros2/README.md) cover both controller modes, input loss and SIGINT cleanup on the follow-up commit. The offline comparisons below are a separate experiment.
