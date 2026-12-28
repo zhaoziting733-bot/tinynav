@@ -1,0 +1,22 @@
+jazzy rmw_fastrtps_cpp go2
+PASS default path alone: 0.50000, 0.00000
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/tn/tinynav/platforms/simulator_control.py", line 99, in <module>
+    main()
+  File "/tmp/tn/tinynav/platforms/simulator_control.py", line 96, in main
+    rclpy.shutdown()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+    context.shutdown()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+Traceback (most recent call last):
+  File "/tmp/tn/check_ros.py", line 195, in <module>
+    trial(False)
+  File "/tmp/tn/check_ros.py", line 187, in trial
+    raise RuntimeError(f"{name} controller exited with code {status} after SIGINT")
+RuntimeError: default controller exited with code 1 after SIGINT

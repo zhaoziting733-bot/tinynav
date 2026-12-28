@@ -1,0 +1,73 @@
+3.12.3 1.26.4 1.13.1
+test_arc_reconstruction_and_camera_offset_across_yaw_wrap (test_simulator_tracking.TestSimulatorTracking.test_arc_reconstruction_and_camera_offset_across_yaw_wrap) ... ok
+test_invalid_speed_and_wrong_plan_frame (test_simulator_tracking.TestSimulatorTracking.test_invalid_speed_and_wrong_plan_frame) ... ok
+test_lost_input_expiry_and_timestamp_skew_stop (test_simulator_tracking.TestSimulatorTracking.test_lost_input_expiry_and_timestamp_skew_stop) ... ok
+test_no_windup_or_repeat_integration_on_same_sample (test_simulator_tracking.TestSimulatorTracking.test_no_windup_or_repeat_integration_on_same_sample) ... ok
+test_replayed_invalid_or_mismatched_messages_stop (test_simulator_tracking.TestSimulatorTracking.test_replayed_invalid_or_mismatched_messages_stop) ... ok
+test_stopped_pivot_and_reverse_do_not_inherit_forward_correction (test_simulator_tracking.TestSimulatorTracking.test_stopped_pivot_and_reverse_do_not_inherit_forward_correction) ... ok
+test_tracking_under_slip_and_a_lateral_disturbance (test_simulator_tracking.TestSimulatorTracking.test_tracking_under_slip_and_a_lateral_disturbance) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.076s
+
+OK
+RUN 1
+jazzy rmw_fastrtps_cpp go2
+PASS default path alone: 0.50000, 0.00000
+PASS default clean SIGINT exit
+PASS preview initial stop and missing odometry
+PASS preview arc: 0.50000, 0.35000
+PASS preview duplicate plan stop: 0.00000, 0.00000
+PASS preview lateral correction: 0.50000, -0.34286
+PASS preview bad odometry stop: 0.00000, 0.00000
+PASS preview recovery: 0.40000, 0.00000
+PASS preview reverse: -0.30000, 0.00000
+PASS preview pivot: 0.00000, -0.40000
+PASS preview stationary: 0.00000, 0.00000
+PASS preview resume before loss of plan: 0.50000, 0.00000
+PASS preview plan loss: first zero after 387.3 ms
+PASS preview resume before loss of odometry: 0.50000, 0.00000
+PASS preview odometry loss: first zero after 396.5 ms
+PASS preview resume after loss: 0.50000, 0.00000
+PASS preview timer: 22 samples, median 49.95 ms
+PASS preview clean SIGINT exit
+RUN 2
+jazzy rmw_fastrtps_cpp go2
+PASS default path alone: 0.50000, 0.00000
+PASS default clean SIGINT exit
+PASS preview initial stop and missing odometry
+PASS preview arc: 0.50000, 0.35000
+PASS preview duplicate plan stop: 0.00000, 0.00000
+PASS preview lateral correction: 0.50000, -0.34286
+PASS preview bad odometry stop: 0.00000, 0.00000
+PASS preview recovery: 0.40000, 0.00000
+PASS preview reverse: -0.30000, 0.00000
+PASS preview pivot: 0.00000, -0.40000
+PASS preview stationary: 0.00000, 0.00000
+PASS preview resume before loss of plan: 0.50000, 0.00000
+PASS preview plan loss: first zero after 379.3 ms
+PASS preview resume before loss of odometry: 0.50000, 0.00000
+PASS preview odometry loss: first zero after 398.6 ms
+PASS preview resume after loss: 0.50000, 0.00000
+PASS preview timer: 22 samples, median 50.04 ms
+PASS preview clean SIGINT exit
+RUN 3
+jazzy rmw_fastrtps_cpp go2
+PASS default path alone: 0.50000, 0.00000
+PASS default clean SIGINT exit
+PASS preview initial stop and missing odometry
+PASS preview arc: 0.50000, 0.35000
+PASS preview duplicate plan stop: 0.00000, 0.00000
+PASS preview lateral correction: 0.50000, -0.34286
+PASS preview bad odometry stop: 0.00000, 0.00000
+PASS preview recovery: 0.40000, 0.00000
+PASS preview reverse: -0.30000, 0.00000
+PASS preview pivot: 0.00000, -0.40000
+PASS preview stationary: 0.00000, 0.00000
+PASS preview resume before loss of plan: 0.50000, 0.00000
+PASS preview plan loss: first zero after 382.4 ms
+PASS preview resume before loss of odometry: 0.50000, 0.00000
+PASS preview odometry loss: first zero after 381.6 ms
+PASS preview resume after loss: 0.50000, 0.00000
+PASS preview timer: 22 samples, median 50.01 ms
+PASS preview clean SIGINT exit

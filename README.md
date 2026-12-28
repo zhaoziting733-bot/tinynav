@@ -2,7 +2,11 @@
 
 The upstream base is `e1a94d6a140163b9ce352ea00859fec60ad7fa9d`. Only the simulator controller, its launcher, documentation and tests changed. No hardware node changed. Normal launch leaves the added behavior disabled.
 
-## Findings
+## ROS 2 integration check
+
+[Three Jazzy runs with real DDS delivery](ros2/README.md) cover both controller modes, input loss and SIGINT cleanup on the follow-up commit. The offline comparisons below are a separate experiment.
+
+## Offline findings
 
 - The seven offline tests passed. They cover angular wrap, camera offset, malformed inputs, replayed stamps, expiry, reverse, pivot, stop, saturation and tracking with disturbance.
 - The upstream planning library and path publisher generated 424 cases across four headings and all 106 velocity pairs. On aligned measurements the largest absolute speed or yaw-rate discrepancy was below 1.5e-14. The camera's optical axis and the planar base use opposite signs for yaw.
