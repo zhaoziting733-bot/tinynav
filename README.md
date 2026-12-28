@@ -2,7 +2,11 @@
 
 The upstream base is `e1a94d6a140163b9ce352ea00859fec60ad7fa9d`. Only the simulator controller, its launcher, documentation and tests changed. No hardware node changed. Normal launch leaves the added behavior disabled.
 
-## Headless Gazebo
+## Current controller (b59c477)
+
+[Delayed path checks](replan/README.md) cover the timer reading odometry before the corresponding plan. In a [new set of 30 Gazebo trials](replan/gazebo/README.md), mean position RMSE was 14.12 cm in default mode and 4.33 cm with preview. The remaining sections record earlier revisions.
+
+## Headless Gazebo (faef423)
 
 [See the 30 runs, measured trajectories and reproduction instructions](gazebo/README.md). With simulator pose feedback on a flat plane, mean position RMSE went from 14.12 cm to 4.23 cm. This experiment uses the repository vehicle and drive plugin, without image processing or a physical robot.
 

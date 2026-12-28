@@ -12,7 +12,7 @@ To repeat, follow the [container instructions](../ros2/README.md#repeat) from ea
 cp ../tiny-media/replan/check_ros.py ../tiny-media/replan/run-container.sh "$stage/"
 ```
 
-The controller runs in a separate process on isolated Linux amd64 with synthetic inputs. No physical robot was connected. The [earlier Gazebo results](../gazebo/README.md) were collected separately on faef423.
+The controller runs in a separate process on isolated Linux amd64 with synthetic inputs. No physical robot was connected. The [new Gazebo trials](gazebo/README.md) use this revision. The [earlier Gazebo results](../gazebo/README.md) were collected separately on faef423.
 
 ## Offline path generator
 
