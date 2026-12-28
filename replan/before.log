@@ -1,0 +1,37 @@
+3.12.3 1.26.4 1.13.1
+test_arc_reconstruction_and_camera_offset_across_yaw_wrap (test_simulator_tracking.TestSimulatorTracking.test_arc_reconstruction_and_camera_offset_across_yaw_wrap) ... ok
+test_invalid_speed_and_wrong_plan_frame (test_simulator_tracking.TestSimulatorTracking.test_invalid_speed_and_wrong_plan_frame) ... ok
+test_lost_input_expiry_and_timestamp_skew_stop (test_simulator_tracking.TestSimulatorTracking.test_lost_input_expiry_and_timestamp_skew_stop) ... ok
+test_no_windup_or_repeat_integration_on_same_sample (test_simulator_tracking.TestSimulatorTracking.test_no_windup_or_repeat_integration_on_same_sample) ... ok
+test_replayed_invalid_or_mismatched_messages_stop (test_simulator_tracking.TestSimulatorTracking.test_replayed_invalid_or_mismatched_messages_stop) ... ok
+test_stopped_pivot_and_reverse_do_not_inherit_forward_correction (test_simulator_tracking.TestSimulatorTracking.test_stopped_pivot_and_reverse_do_not_inherit_forward_correction) ... ok
+test_tracking_under_slip_and_a_lateral_disturbance (test_simulator_tracking.TestSimulatorTracking.test_tracking_under_slip_and_a_lateral_disturbance) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.073s
+
+OK
+RUN 1
+jazzy rmw_fastrtps_cpp go2
+PASS default path alone: 0.50000, 0.00000
+PASS default clean SIGINT exit
+PASS preview initial stop and missing odometry
+PASS preview arc: 0.50000, 0.35000
+PASS preview duplicate plan stop: 0.00000, 0.00000
+PASS preview lateral correction: 0.50000, -0.34286
+PASS preview bad odometry stop: 0.00000, 0.00000
+PASS preview recovery: 0.40000, 0.00000
+PASS preview reverse: -0.30000, 0.00000
+PASS preview pivot: 0.00000, -0.40000
+PASS preview stationary: 0.00000, 0.00000
+PASS preview before replan: 0.50000, 0.00000
+PASS preview clean SIGINT exit
+Traceback (most recent call last):
+  File "/tmp/tn/check_ros.py", line 215, in <module>
+    trial(True)
+  File "/tmp/tn/check_ros.py", line 150, in trial
+    updated = expect("same-frame replan", 1 / 6, -0.4, 0.22)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tn/check_ros.py", line 88, in expect
+    raise AssertionError((name, label, (v, w), received[-5:]))
+AssertionError: ('preview', 'same-frame replan', (0.16666666666666666, -0.4), [(27.435161139, 0.4999999999999999, 0.0), (27.485240993, 0.4999999999999999, 0.0), (27.535147135, 0.4999999999999999, 0.0), (27.585140784, 0.4999999999999999, 0.0)])
