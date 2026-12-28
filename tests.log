@@ -1,0 +1,12 @@
+test_arc_reconstruction_and_camera_offset_across_yaw_wrap (test_simulator_tracking.TestSimulatorTracking.test_arc_reconstruction_and_camera_offset_across_yaw_wrap) ... ok
+test_invalid_speed_and_wrong_plan_frame (test_simulator_tracking.TestSimulatorTracking.test_invalid_speed_and_wrong_plan_frame) ... ok
+test_lost_input_expiry_and_timestamp_skew_stop (test_simulator_tracking.TestSimulatorTracking.test_lost_input_expiry_and_timestamp_skew_stop) ... ok
+test_no_windup_or_repeat_integration_on_same_sample (test_simulator_tracking.TestSimulatorTracking.test_no_windup_or_repeat_integration_on_same_sample) ... ok
+test_replayed_invalid_or_mismatched_messages_stop (test_simulator_tracking.TestSimulatorTracking.test_replayed_invalid_or_mismatched_messages_stop) ... ok
+test_stopped_pivot_and_reverse_do_not_inherit_forward_correction (test_simulator_tracking.TestSimulatorTracking.test_stopped_pivot_and_reverse_do_not_inherit_forward_correction) ... ok
+test_tracking_under_slip_and_a_lateral_disturbance (test_simulator_tracking.TestSimulatorTracking.test_tracking_under_slip_and_a_lateral_disturbance) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.083s
+
+OK

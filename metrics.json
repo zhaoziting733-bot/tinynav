@@ -1,0 +1,42 @@
+{
+  "mean_of_run_rmse_m_before_after_reduction_percent": {
+    "clean": [
+      0.07203699999999999,
+      0.00030337500000000004,
+      99.57886225134305
+    ],
+    "lateral impulse": [
+      0.09988625,
+      0.034276,
+      65.68496664956388
+    ],
+    "gain loss": [
+      0.44285800000000003,
+      0.088637625,
+      79.98509115788808
+    ],
+    "mixed": [
+      0.44397225,
+      0.101371875,
+      77.16706956346934
+    ],
+    "replan from observation": [
+      0.44397225,
+      0.340386875,
+      23.331497633016486
+    ]
+  },
+  "improved": 38,
+  "equal": 2,
+  "worse_final_error": [
+    {
+      "schedule": "jitter",
+      "scenario": "replan from observation",
+      "yaw_rate": "0.6428571428571429",
+      "before_RMSE_m": "0.452184",
+      "after_RMSE_m": "0.406367",
+      "before_end_error_m": "0.807147",
+      "after_end_error_m": "0.857309"
+    }
+  ]
+}

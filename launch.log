@@ -1,0 +1,2 @@
+Default tmux arguments identical to HEAD. Only simulator command changes when enabled.
+uv run python tinynav/platforms/simulator_control.py --ros-args -p use_preview_pid:=true
